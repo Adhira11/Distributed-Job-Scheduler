@@ -283,5 +283,5 @@ frontend/
 
 ## Author
 
-Adhira Srikanth
+Adhira Srikanth (RA2311003011023)
 SRM Institute of Science and Technology
